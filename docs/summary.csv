@@ -1,0 +1,5 @@
+run,trades,win_pct,profit_factor,points,reopened_in_the_past_pct
+Engine with the bug,7452,79.2,1.1,19.8,82.5
+"Same engine, fixed",5519,74.2,0.83,-29.3,0.0
+Fixed trades replayed on 1-minute bars,5519,74.2,0.83,-29.3,
+Buggy trades replayed on 1-minute bars,4037,78.8,1.08,8.5,
